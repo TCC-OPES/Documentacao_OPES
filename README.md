@@ -1,6 +1,10 @@
 # Projeto Integrador - Modelo
 *(OPES - Operações de Planejamento e Estratégia Financeira)*
 
+
+- Login: 111.111.111-11
+- Senha: teste.123
+
 Um modelo para o desenvolvimento do Projeto Integrador do Curso de Técnico em Desenvolvimento de Sistemas para a Internet Integrado ao Ensino Médio do IFC - Campus Araquari.
 
 Professor: [Marco André Mendes](github.com/marcoandre)
